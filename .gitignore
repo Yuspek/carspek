@@ -1,0 +1,26 @@
+# Build Directories
+build/
+bin/
+out/
+.vs/
+.vscode/
+.clangd
+
+# Compiled Binaries & Libraries
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+
+# ROS 2 Workspace Outputs
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Logs & OS Files
+system_log.txt
+.DS_Store
+Thumbs.db
